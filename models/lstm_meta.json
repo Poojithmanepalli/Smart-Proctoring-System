@@ -1,0 +1,23 @@
+{
+  "seq_len": 25,
+  "stride": 2,
+  "target_fps": 5,
+  "feature_cols": [
+    "phone_flag",
+    "book_flag",
+    "multi_person",
+    "gaze_away_flag",
+    "face_not_visible",
+    "behavior_alert",
+    "risk_score"
+  ],
+  "label_col": "risk_score",
+  "device": "cuda",
+  "input_size": 7,
+  "hidden_size": 64,
+  "num_layers": 1,
+  "bidirectional": false,
+
+  "head_type": "sequential",
+  "head_dims": [128, 9]
+}

@@ -1,0 +1,16 @@
+# Core
+opencv-python
+mediapipe
+numpy
+pandas
+matplotlib
+tqdm
+scikit-learn
+
+# Deep learning (PyTorch)
+torch
+torchvision
+torchaudio
+
+# YOLO (Ultralytics)
+ultralytics
